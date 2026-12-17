@@ -1,36 +1,15 @@
 export const theme = {
   colors: {
-    teal: '#0A5C73',
-    tealDark: '#073E4E',
-    tealSoft: '#E2F1F4',
-    coral: '#FF6B4A',
-    coralDark: '#D94F30',
-    coralSoft: '#FFE9E2',
-    sun: '#FFC53D',
-    sunSoft: '#FFF3D6',
-    cream: '#FFF8EE',
-    paper: '#FFFFFF',
-    ink: '#2B2118',
-    night: '#12303A',
-    muted: '#6E5F52',
-    line: '#F0E2CE',
+    night: '#08131F', night2: '#0D1E30', teal: '#00C2A8', tealDark: '#00806E',
+    coral: '#FF5A5F', amber: '#FFB020', sky: '#38BDF8', paper: '#F4F8FB',
+    ink: '#0B1B2A', muted: '#5B7186',
+    glass: 'rgba(255,255,255,0.10)', glassLine: 'rgba(255,255,255,0.28)',
   },
-  radius: { sm: '8px', md: '12px', lg: '18px' },
-  shadow: {
-    card: '0 10px 30px rgba(18, 48, 58, 0.09)',
-    lift: '0 20px 46px rgba(18, 48, 58, 0.18)',
-    glowCoral: '0 0 42px rgba(255, 107, 74, 0.42)',
-    glowTeal: '0 0 42px rgba(10, 92, 115, 0.38)',
-    glowSun: '0 0 42px rgba(255, 197, 61, 0.5)',
-  },
+  radius: { sm: '10px', md: '16px', lg: '24px' },
   font: {
-    display: "'Avenir Next', 'Segoe UI', system-ui, -apple-system, sans-serif",
-    body: "'Segoe UI', system-ui, -apple-system, Roboto, sans-serif",
+    display: "'Avenir Next','Segoe UI',system-ui,-apple-system,sans-serif",
+    body: "'Segoe UI',system-ui,-apple-system,Roboto,sans-serif",
   },
 };
-
 export type Theme = typeof theme;
-
-declare module 'styled-components' {
-  export interface DefaultTheme extends Theme {}
-}
+declare module 'styled-components' { export interface DefaultTheme extends Theme {} }
